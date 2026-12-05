@@ -13,7 +13,7 @@ format:
     transition: fade
     code-fold: true
     highlight-style: github
-    footer: "[https://github.com/artembprokhorov/robust_efficient_copulas_dml_smle](https://github.com/artembprokhorov/robust_efficient_copulas_dml_smle)"
+    footer: "[https://artembprokhorov.github.io/robust_efficient_copulas_dml_smle/copula_20min.html](https://artembprokhorov.github.io/robust_efficient_copulas_dml_smle/copula_20min.html)"
     width: 1600
     height: 1100
     margin: 0.08
